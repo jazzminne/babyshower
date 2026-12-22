@@ -17,7 +17,7 @@
   texto("firma", E.bebe ? `${E.papas} y el pequeño ${E.bebe}` : E.papas);
   texto("d-celebracion", E.celebracion); texto("d-papas", E.papas); texto("d-fecha", E.fechaTexto); texto("d-hora", E.horaTexto);
   texto("d-lugar", E.lugar); texto("d-direccion", E.direccion); texto("u-lugar", E.lugar); texto("u-direccion", E.direccion);
-  $("btn-mapa").href = E.mapa || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${E.lugar}, ${E.direccion}`)}`;
+  $("btn-mapa").href = E.mapa || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${E.lugar}, ${E.direccion}`.replace(/\s+/g, " "))}`;
   const mensaje = invitado ? `${E.mensaje}\n— ${invitado.nombre}` : E.mensaje;
   $("btn-whats").href = `https://wa.me/${(E.whatsapp || "").replace(/\D/g, "")}?text=${encodeURIComponent(mensaje)}`;
 

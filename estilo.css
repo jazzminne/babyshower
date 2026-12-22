@@ -96,7 +96,7 @@ button { font: inherit; color: inherit; }
 .carta-cielo { position: relative; display: block; width: 100%; aspect-ratio: 1 / 1.02; overflow: hidden; border-radius: 50% 50% 0 0 / 36% 36% 0 0; background: linear-gradient(#5e8fca, #9fc1e8 55%, #d7e6f6); box-shadow: 0 0 0 3px #f3ecdf, 0 0 0 4px #dcc9a3; }
 .carta-nube { position: absolute; left: -12%; bottom: -8%; width: 124%; max-width: none; }
 .carta-oso { position: absolute; left: 20%; bottom: 6%; width: 60%; }
-.carta-titulo { margin-top: 6%; font-family: var(--guion); font-size: calc(var(--sw) * .12); line-height: 1.08; text-align: center; padding: .2em .3em .28em; margin-bottom: -.28em; }
+.carta-titulo { margin-top: 6%; font-family: var(--guion); white-space: nowrap; font-size: calc(var(--sw) * .092); line-height: 1.08; text-align: center; padding: .2em .3em .28em; margin-bottom: -.28em; }
 .s-frente { inset: 0; z-index: 3; overflow: hidden; border-radius: 0 0 6px 6px; }
 .s-frente svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .frente-nube { position: absolute; max-width: none; opacity: .95; }
@@ -139,7 +139,7 @@ button { font: inherit; color: inherit; }
 .portada .n5 { width: 128%; left: -14%; bottom: -12%; }
 .oso-rey { position: absolute; left: 21%; bottom: 7%; width: 58%; filter: drop-shadow(0 10px 10px rgba(40,60,110,.25)); }
 .etiqueta { margin: 26px 0 0; font-family: var(--dato); font-size: .95rem; letter-spacing: .32em; text-transform: uppercase; color: var(--suave); }
-.titulo-grande { margin: 4px 0 18px; font-family: var(--guion); font-weight: 400; font-size: clamp(3.4rem, 16.5vw, 5.4rem); line-height: 1.04; }
+.titulo-grande { margin: 8px -20px 20px; white-space: nowrap; font-family: var(--guion); font-weight: 400; font-size: clamp(2.2rem, 12.2vw, 4.4rem); line-height: 1.04; }
 .titulo-grande span { display: block; padding: .22em .3em .3em; margin: -.22em 0 -.3em; }
 .saludo { margin: 0 0 12px; font-size: 1.35rem; color: var(--azul); }
 .firma { margin: 18px 0 0; font-family: var(--guion); font-size: 2.1rem; line-height: 1.2; color: var(--azul); }
@@ -203,3 +203,5 @@ button { font: inherit; color: inherit; }
 
 @media (min-width: 700px) { .pagina { margin: 0 auto; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .musica { transition: none; } }
+
+#d-direccion, #u-direccion { white-space: pre-line; text-wrap: balance; }
